@@ -1,0 +1,76 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.so
+*.egg
+*.egg-info/
+.eggs/
+dist/
+build/
+develop-eggs/
+.installed.cfg
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ---- Virtual Environments ----
+venv/
+env/
+.venv/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# ---- FastAPI / Uvicorn ----
+# Logs e arquivos temporários de execução
+*.log
+*.db
+*.sqlite3
+*.sqlite
+*.pid
+instance/
+uploads/
+tmp/
+media/
+staticfiles/
+
+# ---- IDEs e Editores ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*.bak
+*.tmp
+
+# ---- Testes ----
+.coverage
+htmlcov/
+.tox/
+.nox/
+.cache/
+pytest_cache/
+.pytest_cache/
+nosetests.xml
+coverage.xml
+
+# ---- Docker ----
+*.env
+docker-compose.override.yml
+.env.local
+.env.*.local
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Misc ----
+*.lock
+*.log
+*.out
+*.bak
